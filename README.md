@@ -1,7 +1,5 @@
 # AI-Based Disaster and Emergency Social Media Monitoring System
 
-[GitHub Repository](https://github.com/riya9900/AI-Disaster-Monitoring-System)
-
 ## Project Overview
 An AI-powered emergency monitoring system that tracks public social media posts during natural disasters across English, Hindi, and Punjabi. The platform filters noise and duplicate reports, detects urgent needs, and organizes data on an interactive dashboard to assist relief coordinators.
 
