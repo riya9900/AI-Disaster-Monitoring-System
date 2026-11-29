@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-950: #070d1c;
+  --color-navy-900: #0b1730;
+  --color-navy-800: #112243;
+  --color-navy-700: #1b3160;
+  --color-navy-600: #2a4580;
+  --color-surface: #f3f5f9;
+  --color-ink: #0f1b33;
+  --color-muted: #5b6b85;
+  --color-line: #e3e8f0;
+  --color-crit: #dc2626;
+  --color-high: #ea580c;
+  --color-med: #ca8a04;
+  --color-info: #2563eb;
+  --color-offer: #16a34a;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--color-surface); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+::selection { background: #bfdbfe; }
+* { scrollbar-width: thin; scrollbar-color: #c3cbda transparent; }
+
+.leaflet-container { font-family: var(--font-sans); border-radius: 0.75rem; }
+.leaflet-popup-content-wrapper { border-radius: 0.75rem; box-shadow: 0 10px 30px rgba(11,23,48,.18); }
+.leaflet-popup-content { margin: 12px 14px; }
+
+@keyframes pulse-dot { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+.live-dot { animation: pulse-dot 1.8s ease-in-out infinite; }
+@keyframes slide-in { from { transform: translateX(24px); opacity: 0 } to { transform: none; opacity: 1 } }
+.slide-in { animation: slide-in .18s ease-out; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(4px) } to { opacity: 1; transform: none } }
+.fade-in { animation: fade-in .2s ease-out; }

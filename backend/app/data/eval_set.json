@@ -1,0 +1,1160 @@
+{
+ "posts": [
+  {
+   "text": "Water has entered our ground floor in Patna. 6 of us are on the first floor with a 2 year old. Please send a boat asap",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Patna"
+   ],
+   "needs": [
+    "boat"
+   ],
+   "affected": 6,
+   "casualty": false,
+   "id": "E001"
+  },
+  {
+   "text": "Cloudburst near Kedarnath, several pilgrims reported missing. NDRF team has reached the spot",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Kedarnath"
+   ],
+   "needs": [
+    "rescue"
+   ],
+   "affected": null,
+   "casualty": true,
+   "id": "E002"
+  },
+  {
+   "text": "Our gurdwara in Jalandhar is serving langar and has space for 200 people. Come with kids and elderly",
+   "lang": "en",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Jalandhar"
+   ],
+   "needs": [
+    "food",
+    "shelter"
+   ],
+   "affected": 200,
+   "casualty": false,
+   "id": "E003"
+  },
+  {
+   "text": "Magnitude 6.1 quake jolts Imphal. Buildings cracked, people out on the streets. No injuries reported so far",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "earthquake",
+   "urgency": "medium",
+   "locations": [
+    "Imphal"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E004"
+  },
+  {
+   "text": "Request: elderly couple stuck on 3rd floor, building on fire in Delhi Karol Bagh. Fire brigade has not arrived",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "fire",
+   "urgency": "critical",
+   "locations": [
+    "Delhi"
+   ],
+   "needs": [
+    "rescue"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E005"
+  },
+  {
+   "text": "Relief camp at St Mary's School Kochi has 150 beds and hot meals for those displaced by the landslide",
+   "lang": "en",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "landslide",
+   "urgency": "low",
+   "locations": [
+    "Kochi"
+   ],
+   "needs": [
+    "food",
+    "shelter"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E006"
+  },
+  {
+   "text": "Heavy rain forecast for Chennai, Cuddalore and Nagapattinam for the next 48 hrs. IMD advisory says avoid travel",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "storm",
+   "urgency": "medium",
+   "locations": [
+    "Chennai",
+    "Cuddalore",
+    "Nagapattinam"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E007"
+  },
+  {
+   "text": "Day 3 and still no drinking water or electricity in Muzaffarpur flood relief camp. People are falling sick. Need ORS and a doctor",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Muzaffarpur"
+   ],
+   "needs": [
+    "medical_team",
+    "medicine",
+    "power",
+    "shelter",
+    "water"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E008"
+  },
+  {
+   "text": "Anyone know a good plumber in Pune? Water pipe burst in my kitchen",
+   "lang": "en",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E009"
+  },
+  {
+   "text": "That finale was an absolute disaster, cannot believe they ended it like that",
+   "lang": "en",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E010"
+  },
+  {
+   "text": "Fire at a chemical godown in Surat, thick smoke across the area. Residents asked to stay indoors",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "fire",
+   "urgency": "medium",
+   "locations": [
+    "Surat"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E011"
+  },
+  {
+   "text": "My brother is missing since the landslide in Chamoli. Last seen near the bridge. Please share",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "landslide",
+   "urgency": "high",
+   "locations": [
+    "Chamoli"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": true,
+   "id": "E012"
+  },
+  {
+   "text": "Boats available in Darbhanga, 4 motorboats with trained rowers. Call the volunteers on the helpline",
+   "lang": "en",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Darbhanga"
+   ],
+   "needs": [
+    "boat"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E013"
+  },
+  {
+   "text": "Roads to Manali closed after landslide near Mandi, 200 tourists stranded, army has sent trucks",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "landslide",
+   "urgency": "high",
+   "locations": [
+    "Manali",
+    "Mandi"
+   ],
+   "needs": [
+    "rescue",
+    "transport"
+   ],
+   "affected": 200,
+   "casualty": false,
+   "id": "E014"
+  },
+  {
+   "text": "We have no food since morning in Guwahati, water up to knee level. 15 families. Please send food packets",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Guwahati"
+   ],
+   "needs": [
+    "food"
+   ],
+   "affected": 15,
+   "casualty": false,
+   "id": "E015"
+  },
+  {
+   "text": "Cyclone landfall expected near Puri by evening. Fishermen advised not to venture into the sea. 2 lakh people being shifted",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "storm",
+   "urgency": "high",
+   "locations": [
+    "Puri"
+   ],
+   "needs": [],
+   "affected": 200000,
+   "casualty": false,
+   "id": "E016"
+  },
+  {
+   "text": "Tractors and diesel available for villagers of Fazilka who want to move to higher ground",
+   "lang": "en",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Fazilka"
+   ],
+   "needs": [
+    "transport"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E017"
+  },
+  {
+   "text": "A 9 month old baby with fever, no medicines left and roads blocked by landslide in Uttarkashi. Please help",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "landslide",
+   "urgency": "high",
+   "locations": [
+    "Uttarkashi"
+   ],
+   "needs": [
+    "medicine"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E018"
+  },
+  {
+   "text": "3 labourers killed as wall collapses at construction site in Ahmedabad, police registered a case",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "other",
+   "urgency": "high",
+   "locations": [
+    "Ahmedabad"
+   ],
+   "needs": [],
+   "affected": 3,
+   "casualty": true,
+   "id": "E019"
+  },
+  {
+   "text": "Flood water receding in Ludhiana but many houses still damaged. Distribution of ration kits starts tomorrow at the town hall",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "flood",
+   "urgency": "low",
+   "locations": [
+    "Ludhiana"
+   ],
+   "needs": [
+    "food",
+    "shelter"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E020"
+  },
+  {
+   "text": "Sirens ringing, smoke everywhere, people running out of the mall in Hyderabad. Is everyone safe??",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "fire",
+   "urgency": "high",
+   "locations": [
+    "Hyderabad"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E021"
+  },
+  {
+   "text": "Please RT: need O negative blood donors at Civil Hospital Shimla for landslide victims",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "landslide",
+   "urgency": "high",
+   "locations": [
+    "Shimla"
+   ],
+   "needs": [
+    "medical_team"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E022"
+  },
+  {
+   "text": "Hi all, Diwali sale at our store, 20% off on lamps and lights",
+   "lang": "en",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E023"
+  },
+  {
+   "text": "Lol my phone fell in the flood of water at the beach today",
+   "lang": "en",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E024"
+  },
+  {
+   "text": "Lightning struck two cows in a village near Gaya last night, farmers are worried. No human casualties",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "storm",
+   "urgency": "low",
+   "locations": [
+    "Gaya"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E025"
+  },
+  {
+   "text": "A team of 12 doctors and 3 ambulances is ready at Srinagar for flood relief. Call the control room",
+   "lang": "en",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "flood",
+   "urgency": "low",
+   "locations": [
+    "Srinagar"
+   ],
+   "needs": [
+    "medical_team"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E026"
+  },
+  {
+   "text": "Temple wall collapsed in Nagpur during a stampede, many injured, ambulances needed urgently",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "other",
+   "urgency": "critical",
+   "locations": [
+    "Nagpur"
+   ],
+   "needs": [
+    "medical_team"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E027"
+  },
+  {
+   "text": "Heatwave alert in Rajasthan: temperatures cross 47C. Avoid going out between 12 and 4",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "other",
+   "urgency": "medium",
+   "locations": [
+    "Rajasthan"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E028"
+  },
+  {
+   "text": "We lost everything in the flood in Cuddalore. Kids need clothes and blankets, we are staying under a tarpaulin",
+   "lang": "en",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Cuddalore"
+   ],
+   "needs": [
+    "clothing",
+    "shelter"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E029"
+  },
+  {
+   "text": "The dam gates were opened at 4pm. Villages downstream of Rupnagar please move to safer places",
+   "lang": "en",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Rupnagar"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E030"
+  },
+  {
+   "text": "पटना के राजेंद्र नगर में घरों में पानी घुस गया है, छत पर 10 लोग हैं, नाव भेजिए",
+   "lang": "hi",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "critical",
+   "locations": [
+    "Patna"
+   ],
+   "needs": [
+    "boat"
+   ],
+   "affected": 10,
+   "casualty": false,
+   "id": "E031"
+  },
+  {
+   "text": "देहरादून में भारी बारिश से सड़कें बंद, प्रशासन ने स्कूलों की छुट्टी घोषित की",
+   "lang": "hi",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "storm",
+   "urgency": "low",
+   "locations": [
+    "Dehradun"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E032"
+  },
+  {
+   "text": "हम 50 परिवारों के लिए खाना और कंबल बांट रहे हैं, शिविर गुरुद्वारा साहिब अमृतसर में है",
+   "lang": "hi",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Amritsar"
+   ],
+   "needs": [
+    "clothing",
+    "food",
+    "shelter"
+   ],
+   "affected": 50,
+   "casualty": false,
+   "id": "E033"
+  },
+  {
+   "text": "बुजुर्ग माँ बीमार हैं, दवाई खत्म हो गई है और गांव में पानी भरा है, मुजफ्फरपुर, कृपया मदद करें",
+   "lang": "hi",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Muzaffarpur"
+   ],
+   "needs": [
+    "medicine"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E034"
+  },
+  {
+   "text": "मेरी बिल्डिंग में आग लग गई है, तीसरी मंजिल पर फंसे हैं, बचाओ बचाओ",
+   "lang": "hi",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "fire",
+   "urgency": "critical",
+   "locations": [],
+   "needs": [
+    "rescue"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E035"
+  },
+  {
+   "text": "शिमला में भूस्खलन से 4 लोगों की मौत, कई घायल, राहत कार्य जारी",
+   "lang": "hi",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "landslide",
+   "urgency": "high",
+   "locations": [
+    "Shimla"
+   ],
+   "needs": [
+    "medical_team"
+   ],
+   "affected": 4,
+   "casualty": true,
+   "id": "E036"
+  },
+  {
+   "text": "बाढ़ में सब कुछ बह गया, खाने और पीने के पानी की बहुत जरूरत है, दरभंगा",
+   "lang": "hi",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Darbhanga"
+   ],
+   "needs": [
+    "food",
+    "water"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E037"
+  },
+  {
+   "text": "यह फिल्म तो बिल्कुल आपदा निकली, पैसे बर्बाद",
+   "lang": "hi",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E038"
+  },
+  {
+   "text": "भुज में 5.5 तीव्रता का भूकंप आया, लोग घरों से बाहर निकले, कोई नुकसान की खबर नहीं",
+   "lang": "hi",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "earthquake",
+   "urgency": "low",
+   "locations": [
+    "Bhuj"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E039"
+  },
+  {
+   "text": "मोहाली में मेडिकल कैंप लगा है, डॉक्टर और दवाइयां मुफ्त उपलब्ध हैं",
+   "lang": "hi",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Mohali"
+   ],
+   "needs": [
+    "medical_team",
+    "medicine"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E040"
+  },
+  {
+   "text": "सरकार ने बाढ़ प्रभावित जिलों के लिए राहत पैकेज की घोषणा की",
+   "lang": "hi",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "flood",
+   "urgency": "low",
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E041"
+  },
+  {
+   "text": "जालंधर में नदी का जलस्तर बढ़ रहा है, निचले इलाकों के लोग सुरक्षित स्थान पर जाएं",
+   "lang": "hi",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "flood",
+   "urgency": "medium",
+   "locations": [
+    "Jalandhar"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E042"
+  },
+  {
+   "text": "आज दिल्ली में तेज आंधी और ओलावृष्टि, कई पेड़ गिरे",
+   "lang": "hi",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "storm",
+   "urgency": "low",
+   "locations": [
+    "Delhi"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E043"
+  },
+  {
+   "text": "कृपया हमें एम्बुलेंस भेजें, बस पलट गई है, कई यात्री घायल हैं, लुधियाना हाईवे",
+   "lang": "hi",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "other",
+   "urgency": "high",
+   "locations": [
+    "Ludhiana"
+   ],
+   "needs": [
+    "medical_team"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E044"
+  },
+  {
+   "text": "चेन्नई में बिजली गुल है और पानी भरा है, जनरेटर और पीने का पानी चाहिए",
+   "lang": "hi",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "medium",
+   "locations": [
+    "Chennai"
+   ],
+   "needs": [
+    "power",
+    "water"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E045"
+  },
+  {
+   "text": "हमारा एनजीओ नावें और 20 स्वयंसेवक लेकर गुवाहाटी पहुंच गया है",
+   "lang": "hi",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Guwahati"
+   ],
+   "needs": [
+    "boat"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E046"
+  },
+  {
+   "text": "कल रात मेरे घर के पास तेज आवाज के साथ धमाका हुआ, धुआं ही धुआं, पुलिस पहुंची",
+   "lang": "hi",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "fire",
+   "urgency": "medium",
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E047"
+  },
+  {
+   "text": "ऑफर! दिवाली सेल में सब कुछ आधे दाम पर",
+   "lang": "hi",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E048"
+  },
+  {
+   "text": "ਲੁਧਿਆਣਾ ਦੇ ਪਿੰਡ ਵਿੱਚ ਪਾਣੀ ਭਰ ਗਿਆ ਹੈ, 25 ਲੋਕ ਛੱਤ 'ਤੇ ਫਸੇ ਹਨ, ਕਿਸ਼ਤੀ ਭੇਜੋ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "critical",
+   "locations": [
+    "Ludhiana"
+   ],
+   "needs": [
+    "boat",
+    "rescue"
+   ],
+   "affected": 25,
+   "casualty": false,
+   "id": "E049"
+  },
+  {
+   "text": "ਮੌਸਮ ਵਿਭਾਗ ਨੇ ਪੰਜਾਬ ਵਿੱਚ ਭਾਰੀ ਮੀਂਹ ਦਾ ਅਲਰਟ ਜਾਰੀ ਕੀਤਾ ਹੈ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "storm",
+   "urgency": "medium",
+   "locations": [
+    "Punjab"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E050"
+  },
+  {
+   "text": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਲੰਗਰ ਅਤੇ ਰਹਿਣ ਦਾ ਪ੍ਰਬੰਧ ਹੈ, ਸਾਰੇ ਹੜ੍ਹ ਪੀੜਤ ਆ ਸਕਦੇ ਹਨ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "flood",
+   "urgency": "low",
+   "locations": [
+    "Amritsar"
+   ],
+   "needs": [
+    "food",
+    "shelter"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E051"
+  },
+  {
+   "text": "ਸਾਡੇ ਪਿੰਡ ਵਿੱਚ ਪੀਣ ਵਾਲਾ ਪਾਣੀ ਨਹੀਂ ਹੈ, ਬੱਚੇ ਬਿਮਾਰ ਹਨ, ਗੁਰਦਾਸਪੁਰ, ਕਿਰਪਾ ਕਰਕੇ ਮਦਦ ਕਰੋ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "other",
+   "urgency": "high",
+   "locations": [
+    "Gurdaspur"
+   ],
+   "needs": [
+    "water"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E052"
+  },
+  {
+   "text": "ਇਮਾਰਤ ਵਿੱਚ ਅੱਗ ਲੱਗ ਗਈ ਹੈ, ਲੋਕ ਅੰਦਰ ਫਸੇ ਹਨ, ਫਾਇਰ ਬ੍ਰਿਗੇਡ ਭੇਜੋ, ਪਟਿਆਲਾ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "fire",
+   "urgency": "critical",
+   "locations": [
+    "Patiala"
+   ],
+   "needs": [
+    "rescue"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E053"
+  },
+  {
+   "text": "ਭੂਚਾਲ ਦੇ ਝਟਕੇ ਸ਼੍ਰੀਨਗਰ ਵਿੱਚ ਮਹਿਸੂਸ ਕੀਤੇ ਗਏ, ਲੋਕ ਘਰਾਂ ਤੋਂ ਬਾਹਰ ਨਿਕਲੇ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "earthquake",
+   "urgency": "low",
+   "locations": [
+    "Srinagar"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E054"
+  },
+  {
+   "text": "ਫਿਰੋਜ਼ਪੁਰ ਵਿੱਚ ਸਤਲੁਜ ਦਾ ਪਾਣੀ ਦਾ ਪੱਧਰ ਖ਼ਤਰੇ ਦੇ ਨਿਸ਼ਾਨ ਤੋਂ ਉੱਪਰ, ਪਿੰਡ ਖਾਲੀ ਕਰਵਾਏ ਜਾ ਰਹੇ ਹਨ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [
+    "Ferozepur"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E055"
+  },
+  {
+   "text": "ਮੈਡੀਕਲ ਕੈਂਪ ਮੋਗਾ ਵਿੱਚ ਲੱਗਿਆ ਹੈ, ਡਾਕਟਰ ਅਤੇ ਦਵਾਈਆਂ ਮੁਫ਼ਤ ਮਿਲ ਰਹੀਆਂ ਹਨ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Moga"
+   ],
+   "needs": [
+    "medical_team",
+    "medicine"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E056"
+  },
+  {
+   "text": "ਸਾਨੂੰ ਕੰਬਲ ਅਤੇ ਤਰਪਾਲਾਂ ਚਾਹੀਦੀਆਂ ਹਨ, ਘਰ ਡਿੱਗ ਗਏ ਹਨ, ਰੂਪਨਗਰ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "other",
+   "urgency": "medium",
+   "locations": [
+    "Rupnagar"
+   ],
+   "needs": [
+    "clothing",
+    "shelter"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E057"
+  },
+  {
+   "text": "ਇਹ ਫਿਲਮ ਤਾਂ ਪੂਰੀ ਆਫ਼ਤ ਸੀ, ਪੈਸੇ ਬਰਬਾਦ",
+   "lang": "pa",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E058"
+  },
+  {
+   "text": "ਹੜ੍ਹ ਕਾਰਨ 3 ਲੋਕਾਂ ਦੀ ਮੌਤ, ਪ੍ਰਸ਼ਾਸਨ ਨੇ ਮੁਆਵਜ਼ੇ ਦਾ ਐਲਾਨ ਕੀਤਾ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "flood",
+   "urgency": "high",
+   "locations": [],
+   "needs": [],
+   "affected": 3,
+   "casualty": true,
+   "id": "E059"
+  },
+  {
+   "text": "ਬਠਿੰਡਾ ਵਿੱਚ ਗੜੇਮਾਰੀ ਨਾਲ ਫ਼ਸਲਾਂ ਦਾ ਨੁਕਸਾਨ, ਕਿਸਾਨ ਮੁਆਵਜ਼ੇ ਦੀ ਮੰਗ ਕਰ ਰਹੇ ਹਨ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "storm",
+   "urgency": "low",
+   "locations": [
+    "Bathinda"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E060"
+  },
+  {
+   "text": "ਅਸੀਂ ਟਰੈਕਟਰ ਅਤੇ ਟਰੱਕ ਲੈ ਕੇ ਕਪੂਰਥਲਾ ਪਹੁੰਚ ਗਏ ਹਾਂ, ਲੋਕਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਥਾਂ ਲਿਜਾਣ ਲਈ ਤਿਆਰ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Kapurthala"
+   ],
+   "needs": [
+    "transport"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E061"
+  },
+  {
+   "text": "ਮੇਰੀ ਮਾਂ ਨੂੰ ਇਨਸੁਲਿਨ ਚਾਹੀਦੀ ਹੈ, ਸੜਕਾਂ ਬੰਦ ਹਨ, ਪਠਾਨਕੋਟ, ਤੁਰੰਤ ਮਦਦ ਕਰੋ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "other",
+   "urgency": "high",
+   "locations": [
+    "Pathankot"
+   ],
+   "needs": [
+    "medicine"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E062"
+  },
+  {
+   "text": "ਅੱਜ ਮੈਚ ਵਿੱਚ ਭਾਰਤ ਨੇ ਧਮਾਕੇਦਾਰ ਜਿੱਤ ਹਾਸਲ ਕੀਤੀ",
+   "lang": "pa",
+   "relevant": false,
+   "category": "irrelevant",
+   "disaster_type": null,
+   "urgency": null,
+   "locations": [],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E063"
+  },
+  {
+   "text": "ਜਲੰਧਰ ਵਿੱਚ ਬਿਜਲੀ ਬੰਦ ਹੈ ਅਤੇ ਪਾਣੀ ਭਰਿਆ ਹੈ, ਜਨਰੇਟਰ ਚਾਹੀਦਾ ਹੈ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "medium",
+   "locations": [
+    "Jalandhar"
+   ],
+   "needs": [
+    "power"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E064"
+  },
+  {
+   "text": "ਹਿਮਾਚਲ ਵਿੱਚ ਜ਼ਮੀਨ ਖਿਸਕਣ ਕਾਰਨ ਹਾਈਵੇ ਬੰਦ, ਪ੍ਰਸ਼ਾਸਨ ਮਲਬਾ ਹਟਾ ਰਿਹਾ ਹੈ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "landslide",
+   "urgency": "low",
+   "locations": [
+    "Himachal Pradesh"
+   ],
+   "needs": [],
+   "affected": null,
+   "casualty": false,
+   "id": "E065"
+  },
+  {
+   "text": "ਮੋਹਾਲੀ ਵਿੱਚ ਫੈਕਟਰੀ ਵਿੱਚ ਧਮਾਕਾ ਅਤੇ ਅੱਗ, 8 ਮਜ਼ਦੂਰ ਜ਼ਖਮੀ, ਐਂਬੂਲੈਂਸਾਂ ਮੌਕੇ 'ਤੇ ਪਹੁੰਚੀਆਂ",
+   "lang": "pa",
+   "relevant": true,
+   "category": "general_update",
+   "disaster_type": "fire",
+   "urgency": "high",
+   "locations": [
+    "Mohali"
+   ],
+   "needs": [
+    "medical_team"
+   ],
+   "affected": 8,
+   "casualty": false,
+   "id": "E066"
+  },
+  {
+   "text": "Bhai Ludhiana mein bahut paani bhar gaya hai, ghar mein fase hue hain, jaldi bachao",
+   "lang": "hi",
+   "relevant": true,
+   "category": "rescue_request",
+   "disaster_type": "flood",
+   "urgency": "critical",
+   "locations": [
+    "Ludhiana"
+   ],
+   "needs": [
+    "rescue"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E067"
+  },
+  {
+   "text": "Amritsar mein langar chal raha hai, khana aur peene ka paani free hai sabke liye",
+   "lang": "hi",
+   "relevant": true,
+   "category": "resource_offer",
+   "disaster_type": "other",
+   "urgency": "low",
+   "locations": [
+    "Amritsar"
+   ],
+   "needs": [
+    "food",
+    "water"
+   ],
+   "affected": null,
+   "casualty": false,
+   "id": "E068"
+  }
+ ],
+ "duplicate_pairs": [
+  {
+   "a": "SOS 12 people trapped on roof in Ludhiana water rising need boat",
+   "b": "RT @helpdesk: SOS 12 people trapped on roof in Ludhiana water rising need boat https://t.co/abc123",
+   "is_duplicate": true
+  },
+  {
+   "a": "Free food and drinking water available at Gurdwara Sahib in Amritsar for flood victims",
+   "b": "Free food & drinking water available at Gurdwara Sahib Amritsar for flood victims!!",
+   "is_duplicate": true
+  },
+  {
+   "a": "लुधियाना में 20 लोग छत पर फंसे हैं, कृपया बचाओ",
+   "b": "लुधियाना में 20 लोग छत पर फंसे हैं, कृपया बचाओ 🙏 #बाढ़",
+   "is_duplicate": true
+  },
+  {
+   "a": "ਜਲੰਧਰ ਵਿੱਚ ਹੜ੍ਹ ਕਾਰਨ 30 ਪਰਿਵਾਰ ਫਸੇ ਹਨ, ਖਾਣਾ ਚਾਹੀਦਾ ਹੈ",
+   "b": "ਜਲੰਧਰ ਵਿੱਚ ਹੜ੍ਹ ਕਾਰਨ 30 ਪਰਿਵਾਰ ਫਸੇ ਹਨ ਖਾਣਾ ਚਾਹੀਦਾ ਹੈ!!",
+   "is_duplicate": true
+  },
+  {
+   "a": "Need boat urgently, 20 people trapped in Ludhiana",
+   "b": "Free food available in Ludhiana for 20 families",
+   "is_duplicate": false
+  },
+  {
+   "a": "12 people trapped on the roof in Patna, please send a boat",
+   "b": "12 people trapped on the roof in Ludhiana, please send a boat",
+   "is_duplicate": false
+  },
+  {
+   "a": "Earthquake of magnitude 5.8 hits near Guwahati",
+   "b": "Magnitude 5.8 earthquake strikes near Guwahati",
+   "is_duplicate": true
+  },
+  {
+   "a": "Earthquake of magnitude 5.8 hits near Guwahati",
+   "b": "Earthquake of magnitude 4.1 hits near Imphal",
+   "is_duplicate": false
+  },
+  {
+   "a": "IMD issues red alert for heavy rain in Kerala, schools closed",
+   "b": "@newsdesk IMD issues red alert for heavy rain in Kerala, schools closed",
+   "is_duplicate": true
+  },
+  {
+   "a": "पटना में बाढ़ से हालात खराब, राहत शिविर शुरू",
+   "b": "दिल्ली में आग लगने से कई दुकानें जलीं",
+   "is_duplicate": false
+  },
+  {
+   "a": "Medical camp open in Moga with free medicines and doctors",
+   "b": "Dam gates opened at Bhakra, villagers asked to move to higher ground",
+   "is_duplicate": false
+  },
+  {
+   "a": "Please help, family stranded in Muzaffarpur flood, no food since two days",
+   "b": "Please help!! Family stranded in Muzaffarpur flood no food since two days",
+   "is_duplicate": true
+  }
+ ]
+}
